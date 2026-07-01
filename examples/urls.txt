@@ -1,0 +1,19 @@
+# Sample URLs to try with gclid-inspect.
+
+# A healthy Google Ads landing URL
+https://shop.example.com/product/merino-sock?gclid=Cj0KCQjwabc123&utm_source=google&utm_medium=cpc&utm_campaign=spring-sale
+
+# iOS traffic: gclid alongside wbraid
+https://shop.example.com/?gclid=Cj0abc&wbraid=Cj0wbr
+
+# Multiple platforms on one URL
+https://shop.example.com/?gclid=a&fbclid=b&msclkid=c&ttclid=d&utm_source=meta
+
+# A stripped click ID (empty value)
+https://shop.example.com/?gclid=
+
+# PII sitting in the URL (don't do this)
+https://shop.example.com/thank-you?gclid=a&email=jane@example.com
+
+# Single-page app with a fragment after the click ID
+https://app.example.com/?gclid=a#/dashboard

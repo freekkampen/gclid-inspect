@@ -1,0 +1,51 @@
+{
+  "name": "gclid-inspect",
+  "version": "0.1.0",
+  "description": "Inspect the ad click IDs and tracking parameters on a URL (gclid, wbraid, gbraid, fbclid, msclkid, and more), and check whether they survive the landing-page redirects.",
+  "type": "module",
+  "bin": {
+    "gclid-inspect": "bin/gclid-inspect.js"
+  },
+  "exports": {
+    ".": "./src/inspect.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [
+    "gclid",
+    "wbraid",
+    "gbraid",
+    "fbclid",
+    "msclkid",
+    "google-ads",
+    "click-id",
+    "utm",
+    "attribution",
+    "analytics",
+    "cli"
+  ],
+  "author": "Freek Kampen <hello@newnorth.nl> (https://freekkampen.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/freekkampen/gclid-inspect#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/freekkampen/gclid-inspect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/freekkampen/gclid-inspect/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.7"
+  }
+}
